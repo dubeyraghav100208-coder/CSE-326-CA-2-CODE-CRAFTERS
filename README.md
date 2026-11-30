@@ -3,7 +3,7 @@
 A front-end web portal where students can register an internship, follow the NOC approval steps and keep a weekly training diary.
 
 **Course:** CSE 326  
-**Team:** CodeCrafters  
+**Team:** CodeCrafters   
 **University:** Lovely Professional University
 
 ## Features
